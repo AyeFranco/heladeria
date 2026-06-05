@@ -1,0 +1,14 @@
+# Credenciales de Supabase - NUNCA subir esto a GitHub
+supabase-config.js
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+*.swp
+
+# Node (por si acaso)
+node_modules/

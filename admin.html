@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Heladería Monroig</title>
+    <link rel="stylesheet" href="admin.css">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+    <!-- LOGIN -->
+    <div id="loginScreen" class="login-screen">
+        <div class="login-card">
+            <div class="login-logo">🍦</div>
+            <h1>Administración</h1>
+            <p>Heladería Monroig</p>
+            <div class="login-form">
+                <input type="email" id="loginEmail" placeholder="Email" autocomplete="email">
+                <input type="password" id="loginPassword" placeholder="Contraseña" autocomplete="current-password">
+                <button onclick="login()" id="loginBtn">Ingresar</button>
+                <p id="loginError" class="login-error"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- DASHBOARD -->
+    <div id="dashboard" class="dashboard hidden">
+        <header class="admin-header">
+            <div class="admin-header-content">
+                <a href="index.html" class="back-link">← Volver al sitio</a>
+                <h1>🍦 Panel de Administración</h1>
+                <div class="admin-user">
+                    <span id="userEmail"></span>
+                    <button onclick="logout()" class="btn-logout">Salir</button>
+                </div>
+            </div>
+        </header>
+
+        <nav class="admin-tabs">
+            <button class="tab active" onclick="switchTab('products', this)">Productos</button>
+            <button class="tab" onclick="switchTab('flavors', this)">Sabores</button>
+            <button class="tab" onclick="switchTab('options', this)">Opciones</button>
+            <button class="tab" onclick="switchTab('sections', this)">Secciones</button>
+            <button class="tab" onclick="switchTab('reviews', this)">Reseñas</button>
+        </nav>
+
+        <!-- Tab: Productos -->
+        <div id="tab-products" class="tab-content active">
+            <div class="tab-header">
+                <h2>Productos</h2>
+                <button onclick="openProductForm()" class="btn-primary">+ Nuevo Producto</button>
+            </div>
+            <div id="productsTable" class="table-container"></div>
+        </div>
+
+        <!-- Tab: Sabores -->
+        <div id="tab-flavors" class="tab-content">
+            <div class="tab-header">
+                <h2>Sabores</h2>
+                <button onclick="openFlavorForm()" class="btn-primary">+ Nuevo Sabor</button>
+            </div>
+            <div id="flavorsTable" class="table-container"></div>
+        </div>
+
+        <!-- Tab: Opciones -->
+        <div id="tab-options" class="tab-content">
+            <div class="tab-header">
+                <h2>Opciones de Producto</h2>
+                <button onclick="openOptionForm()" class="btn-primary">+ Nueva Opción</button>
+            </div>
+            <p class="tab-desc">Opciones específicas para productos como Cubanitos o Tabletas.</p>
+            <div id="optionsTable" class="table-container"></div>
+        </div>
+
+        <!-- Tab: Secciones -->
+        <div id="tab-sections" class="tab-content">
+            <div class="tab-header">
+                <h2>Secciones</h2>
+                <button onclick="openSectionForm()" class="btn-primary">+ Nueva Sección</button>
+            </div>
+            <div id="sectionsTable" class="table-container"></div>
+        </div>
+
+        <!-- Tab: Reseñas -->
+        <div id="tab-reviews" class="tab-content">
+            <div class="tab-header">
+                <h2>Reseñas de Clientes</h2>
+            </div>
+            <p class="tab-desc">Reseñas publicadas por los clientes. Podés eliminar las inapropiadas.</p>
+            <div id="reviewsTable" class="table-container"></div>
+        </div>
+    </div>
+
+    <!-- MODAL FORMULARIO -->
+    <div class="modal" id="formModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeFormModal()">×</button>
+            <h2 id="formTitle" class="modal-title"></h2>
+            <div id="formBody"></div>
+        </div>
+    </div>
+
+    <script src="supabase-config.js"></script>
+    <script src="admin.js"></script>
+</body>
+</html>

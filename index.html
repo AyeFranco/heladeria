@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heladería Monroig - Rafaela, Santa Fe</title>
+    <link rel="icon" href="imagenes/logo.jpg" type="image/jpeg">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo-section">
+                <div class="logo"><img src="imagenes/logo.jpg" alt="Monroig"></div>
+                <div class="logo-text">
+                    <h1>Heladería Monroig</h1>
+                    <p>Rafaela, Santa Fe</p>
+                </div>
+            </div>
+            <div class="header-actions">
+                <div class="header-social">
+                    <a href="https://www.pedidosya.com.ar/restaurantes/rafaela/heladeria-monroig-menu" target="_blank" class="social-pill social-pill--pedidosya">🛵 <span>PedidosYa Bv Irigoyen</span></a>
+                    <a href="https://www.pedidosya.com.ar/restaurantes/rafaela/heladeria-monroig-menu" target="_blank" class="social-pill social-pill--pedidosya">🛵 <span>PedidosYa Av Italia</span></a>
+                    <a href="https://www.instagram.com/heladeria.monroig?igsh=MW9waWFsOWdkejhwbQ==" target="_blank" class="social-pill social-pill--instagram">📸 <span>Instagram</span></a>
+                    <a href="https://wa.me/5493492588374" target="_blank" class="social-pill social-pill--whatsapp">💬 <span>WhatsApp</span></a>
+                    <a href="productos.html" class="social-pill social-pill--order">🛒 <span>Hacer Pedido</span></a>
+                </div>
+                <button class="dark-toggle" id="darkToggle" onclick="toggleDarkMode()"><span id="darkIcon">🌙</span></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 1. HERO BANNER -->
+    <section class="hero-banner">
+        <img src="imagenes/logo-light.png" alt="Heladería Monroig" class="hero-logo hero-logo--light">
+        <img src="imagenes/logo-dark.jpg" alt="Heladería Monroig" class="hero-logo hero-logo--dark" >
+        <div class="hero-title-wrap">
+            <span class="hero-title">HELADERÍA</span>
+            <span class="hero-title">MONROIG</span>
+        </div>
+    </section>
+
+    <!-- 2. CARDS: Productos y Sabores -->
+    <section class="home-cards">
+        <a href="productos.html" class="home-card">
+            <div class="home-card__img" style="background-image: url('imagenes/productos.jpg');"><div class="home-card__overlay"></div></div>
+            <div class="home-card__text"><h3>Nuestros Productos</h3><p>Helados, tortas, individuales y más</p><span class="home-card__arrow">→</span></div>
+        </a>
+        <a href="sabores.html" class="home-card">
+            <div class="home-card__img" style="background-image: url('imagenes/sabores.jpg');"><div class="home-card__overlay"></div></div>
+            <div class="home-card__text"><h3>Nuestros Sabores</h3><p>Descubrí todos nuestros gustos</p><span class="home-card__arrow">→</span></div>
+        </a>
+    </section>
+
+      <!-- 3. TRES COLUMNAS: Carrusel Izq | Clima | Carrusel Der -->
+    <section class="triple-section">
+        <!-- Carrusel Izquierdo -->
+        <div class="promo-carousel">
+            <div class="promo-slide active"><div class="promo-img" style="background-image: url('imagenes/promocion-1.jpg');"></div></div>
+            <div class="promo-slide"><div class="promo-img" style="background-image: url('imagenes/promocion-2.jpg');"></div></div>
+            <div class="promo-slide"><div class="promo-img" style="background-image: url('imagenes/promocion-3.jpg');"></div></div>
+            <div class="promo-slide"><div class="promo-img" style="background-image: url('imagenes/promocion-4.jpg');"></div></div>
+            <div class="promo-slide"><div class="promo-img" style="background-image: url('imagenes/promocion-5.jpg');"></div></div>
+            <div class="promo-slide"><div class="promo-img" style="background-image: url('imagenes/promocion-6.jpg');"></div></div>
+            <div class="promo-slide"><div class="promo-img" style="background-image: url('imagenes/promocion-7.jpg');"></div></div>
+            <div class="promo-slide"><div class="promo-img" style="background-image: url('imagenes/promocion-8.jpg');"></div></div>
+            <div class="promo-slide"><div class="promo-img" style="background-image: url('imagenes/promocion-9.jpg');"></div></div>
+            <div class="promo-slide"><div class="promo-img" style="background-image: url('imagenes/promocion-10.jpg');"></div></div>
+            <div class="promo-slide"><div class="promo-img" style="background-image: url('imagenes/promocion-11.jpg');"></div></div>
+            <div class="promo-slide"><div class="promo-img" style="background-image: url('imagenes/promocion-12.jpg');"></div></div>
+            <div class="promo-slide"><div class="promo-img" style="background-image: url('imagenes/promocion-13.jpg');"></div></div>
+            <div class="promo-slide"><div class="promo-img" style="background-image: url('imagenes/promocion-14.jpg');"></div></div>
+            <div class="promo-slide"><div class="promo-img" style="background-image: url('imagenes/promocion-15.jpg');"></div></div>
+            <div class="promo-slide"><div class="promo-img" style="background-image: url('imagenes/promocion-16.jpg');"></div></div>
+            <div class="promo-slide"><div class="promo-img" style="background-image: url('imagenes/promocion-17.jpg');"></div></div>
+            <div class="promo-slide"><div class="promo-img" style="background-image: url('imagenes/promocion-18.jpg');"></div></div>
+            <div class="promo-slide"><div class="promo-img" style="background-image: url('imagenes/promocion-19.jpg');"></div></div>
+            <div class="promo-slide"><div class="promo-img" style="background-image: url('imagenes/promocion-20.jpg');"></div></div>
+            <div class="promo-slide"><div class="promo-img" style="background-image: url('imagenes/promocion-21.jpg');"></div></div>
+
+        </div>
+ 
+        <!-- Banner Clima (centro) -->
+        <div class="weather-card" id="weatherBanner">
+            <div class="weather-banner__bg" id="weatherBg"></div>
+            <div class="weather-card__content">
+                <span class="weather-big-icon" id="weatherBigIcon">☀️</span>
+                <span class="weather-temp" id="weatherTemp">--°C</span>
+                <span class="weather-msg" id="weatherMsg">Cargando clima...</span>
+            </div>
+        </div>
+ 
+        <!-- Carrusel Derecho -->
+        <div class="promo-carousel">
+            <div class="promo-slide active"><div class="promo-img" style="background-image: url('imagenes/promocion-1.jpg');"></div></div>
+            <div class="promo-slide"><div class="promo-img" style="background-image: url('imagenes/promocion-2.jpg');"></div></div>
+            <div class="promo-slide"><div class="promo-img" style="background-image: url('imagenes/promocion-3.jpg');"></div></div>
+            <div class="promo-slide"><div class="promo-img" style="background-image: url('imagenes/promocion-4.jpg');"></div></div>
+            <div class="promo-slide"><div class="promo-img" style="background-image: url('imagenes/promocion-5.jpg');"></div></div>
+            <div class="promo-slide"><div class="promo-img" style="background-image: url('imagenes/promocion-6.jpg');"></div></div>
+            <div class="promo-slide"><div class="promo-img" style="background-image: url('imagenes/promocion-7.jpg');"></div></div>
+            <div class="promo-slide"><div class="promo-img" style="background-image: url('imagenes/promocion-8.jpg');"></div></div>
+            <div class="promo-slide"><div class="promo-img" style="background-image: url('imagenes/promocion-9.jpg');"></div></div>
+            <div class="promo-slide"><div class="promo-img" style="background-image: url('imagenes/promocion-10.jpg');"></div></div>
+            <div class="promo-slide"><div class="promo-img" style="background-image: url('imagenes/promocion-11.jpg');"></div></div>
+            <div class="promo-slide"><div class="promo-img" style="background-image: url('imagenes/promocion-12.jpg');"></div></div>
+            <div class="promo-slide"><div class="promo-img" style="background-image: url('imagenes/promocion-13.jpg');"></div></div>
+            <div class="promo-slide"><div class="promo-img" style="background-image: url('imagenes/promocion-14.jpg');"></div></div>
+            <div class="promo-slide"><div class="promo-img" style="background-image: url('imagenes/promocion-15.jpg');"></div></div>
+            <div class="promo-slide"><div class="promo-img" style="background-image: url('imagenes/promocion-16.jpg');"></div></div>
+            <div class="promo-slide"><div class="promo-img" style="background-image: url('imagenes/promocion-17.jpg');"></div></div>
+            <div class="promo-slide"><div class="promo-img" style="background-image: url('imagenes/promocion-18.jpg');"></div></div>
+            <div class="promo-slide"><div class="promo-img" style="background-image: url('imagenes/promocion-19.jpg');"></div></div>
+            <div class="promo-slide"><div class="promo-img" style="background-image: url('imagenes/promocion-20.jpg');"></div></div>
+            <div class="promo-slide"><div class="promo-img" style="background-image: url('imagenes/promocion-21.jpg');"></div></div>
+
+        </div>
+    </section>
+
+    <!-- 4. CARRUSEL SUCURSALES -->
+    <div class="carousel">
+        <div class="carousel-slide active" style="background: url('imagenes/irigoyen2.jpeg') center/cover;">
+            <div class="slide-content" style="background: rgba(0,0,0,0.3); padding: 2rem 3rem; border-radius: 16px;">
+                <h2>BV IRIGOYEN 582</h2><p>📍 Rafaela, Santa Fe</p>
+            </div>
+        </div>
+        <div class="carousel-slide" style="background: url('imagenes/santaFee.jpg') center/cover;">
+            <div class="slide-content" style="background: rgba(0,0,0,0.3); padding: 2rem 3rem; border-radius: 16px;">
+                <h2>AV ITALIA 7</h2><p>📍 Rafaela, Santa Fe</p>
+            </div>
+        </div>
+        <div class="carousel-slide" style="background: url('imagenes/pedido.jpg') center/cover;">
+            <div class="slide-content" style="cursor:pointer; background: rgba(0,0,0,0.5); padding: 1rem 2rem; border-radius: 16px;" onclick="window.location.href='productos.html'">
+                <h2>¡HACÉ TU PEDIDO!</h2><p>👉 Hacé clic aquí</p>
+            </div>
+        </div>
+        <div class="carousel-indicators">
+            <button class="indicator active" onclick="goToSlide(0)"></button>
+            <button class="indicator" onclick="goToSlide(1)"></button>
+            <button class="indicator" onclick="goToSlide(2)"></button>
+        </div>
+    </div>
+
+    <!-- 5. SUCURSALES + HORARIOS -->
+    <section class="locations-section">
+        <div class="locations-grid">
+            <div>
+                <h2 class="section-title">📍 Nuestras Sucursales</h2>
+                <div class="location-item">
+                    <div class="location-pin">🏪</div>
+                    <div class="location-text">
+                        <h3>BV Irigoyen</h3>
+                        <p>Blvd. Hipólito Yrigoyen 582, Rafaela</p>
+                        <a href="https://maps.app.goo.gl/3cz1hWeiCSywtLut6" target="_blank" class="location-link">Ver en Google Maps →</a>
+                    </div>
+                    <div class="location-mini-map">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3410.659430487738!2d-61.493204899999995!3d-31.257849999999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95caaf0986e98b99%3A0xb9ba35a471f8faea!2sHelader%C3%ADa%20Monroig!5e0!3m2!1ses-419!2sar!4v1773795175107!5m2!1ses-419!2sar" loading="lazy"></iframe>
+                    </div>
+                </div>
+                <div class="location-item">
+                    <div class="location-pin">🏪</div>
+                    <div class="location-text">
+                        <h3>BV Santa Fe</h3>
+                        <p>Av. Italia 7 (esquina Bv. Santa Fe), Rafaela</p>
+                        <a href="https://maps.app.goo.gl/LSVaWbFv6ubLFjFKA" target="_blank" class="location-link">Ver en Google Maps →</a>
+                    </div>
+                    <div class="location-mini-map">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13642.809692773058!2d-61.4940708563041!3d-31.25666013936804!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95caaf44f6b8f9d5%3A0x761114cbd85cb087!2sHeladeria%20Monroig!5e0!3m2!1ses-419!2sar!4v1773795336228!5m2!1ses-419!2sar" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <h2 class="section-title">🕐 Horarios</h2>
+                <div class="hours-card">
+                    <div class="hours-row"><span class="hours-day">Lunes y Martes</span><span class="hours-time">18:00 - 00:00</span></div>
+                    <div class="hours-divider"></div>
+                    <div class="hours-row"><span class="hours-day">Miércoles a Sábados</span><span class="hours-time">12:00 - 01:00</span></div>
+                    <div class="hours-divider"></div>
+                    <div class="hours-row"><span class="hours-day">Domingos</span><span class="hours-time">12:00 - 00:30</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CURIOSIDADES SOBRE NOSOTROS -->
+    <section class="blog-section">
+        <h2 class="section-title center">📰 Curiosidades sobre nosotros</h2>
+        <div class="blog-grid blog-grid--single">
+            <a href="https://radiorafaela.com.ar/negocios-y-empresas/datos-y-secretos-del-helado-con-imanol-de-heladerias-monroig-el-helado-se-consume-todo-el-anio-no-solo-en-verano" target="_blank" class="blog-card">
+                <div class="blog-card__img" style="background-image: url('imagenes/nota.jpg');">
+                    <div class="blog-card__overlay"></div>
+                </div>
+                <div class="blog-card__body">
+                    <span class="blog-card__source">Radio Rafaela</span>
+                    <h3 class="blog-card__title">Datos y secretos del helado con Imanol Monroig</h3>
+                    <p class="blog-card__subtitle">Imanol pasó por Radio Rafaela y compartió los secretos de la producción artesanal, la frescura como prioridad y por qué el helado se disfruta todo el año.</p>
+                    <span class="blog-card__cta">Leer la nota →</span>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- 7. RANKING -->
+    <section class="ranking-section">
+        <h2 class="section-title center">🏆 Top 5 Sabores</h2>
+        <p class="section-subtitle">Los más pedidos por nuestros clientes</p>
+        <div class="ranking-list" id="rankingList"></div>
+    </section>
+
+    <!-- 8. RESEÑAS -->
+    <section class="reviews-section">
+        <h2 class="section-title center">💬 Lo que dicen nuestros clientes</h2>
+        <div class="reviews-wrapper">
+            <button class="reviews-arrow reviews-arrow--left hidden" id="reviewsPrev" onclick="changeReviewPage(-1)">‹</button>
+            <div class="reviews-grid" id="reviewsGrid"></div>
+            <button class="reviews-arrow reviews-arrow--right hidden" id="reviewsNext" onclick="changeReviewPage(1)">›</button>
+        </div>
+        <div class="reviews-page-info" id="reviewsPageInfo"></div>
+        <div class="review-form-container">
+            <h3>Dejá tu reseña</h3>
+            <div class="review-form">
+                <input type="text" id="reviewName" placeholder="Tu nombre" maxlength="50">
+                <div class="review-stars" id="reviewStars">
+                    <span class="star" onclick="setRating(1)">★</span><span class="star" onclick="setRating(2)">★</span><span class="star" onclick="setRating(3)">★</span><span class="star" onclick="setRating(4)">★</span><span class="star" onclick="setRating(5)">★</span>
+                </div>
+                <textarea id="reviewComment" placeholder="Contanos tu experiencia..." maxlength="300" rows="3"></textarea>
+                <button class="btn-submit-review" onclick="submitReview()">Enviar reseña</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p class="footer-title">Heladería Monroig</p>
+            <p class="footer-subtitle">Rafaela, Santa Fe · Los mejores helados artesanales</p>
+            <div class="footer-links"><a href="productos.html">Productos</a><a href="sabores.html">Sabores</a><a href="https://www.instagram.com/heladeriamonroig" target="_blank">Instagram</a></div>
+            <div class="admin-link"><a href="admin.html" class="admin-btn">· Administración ·</a></div>
+        </div>
+    </footer>
+
+    <script src="supabase-config.js"></script>
+    <script src="home.js"></script>
+</body>
+</html>

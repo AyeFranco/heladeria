@@ -1,0 +1,12 @@
+{
+  "name": "heladeria-monroig",
+  "version": "1.0.0",
+  "description": "Sitio web de Heladería Monroig - Rafaela, Santa Fe",
+  "scripts": {
+    "build": "node build.js",
+    "dev": "node build.js && npx serve ."
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

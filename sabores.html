@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabores - Heladería Monroig</title>
+    <link rel="icon" href="imagenes/logo.jpg" type="image/jpeg">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo-section">
+                <a href="index.html" class="back-home">← Inicio</a>
+                <div class="logo"><img src="imagenes/logo.jpg" alt="Monroig"></div>
+                <div class="logo-text">
+                    <h1>Nuestros Sabores</h1>
+                    <p>Heladería Monroig</p>
+                </div>
+            </div>
+            <div class="header-actions">
+                <button class="dark-toggle" id="darkToggle" onclick="toggleDarkMode()"><span id="darkIcon">🌙</span></button>
+                <a href="productos.html" class="header-link">Hacer Pedido →</a>
+            </div>
+        </div>
+    </header>
+
+    <div id="loading" class="loading-spinner"><div class="spinner"></div><p>Cargando sabores...</p></div>
+    <main id="sabores-container" class="page-content"></main>
+
+    <!-- Ruleta de Sabores -->
+    <section class="wheel-section">
+        <h2 class="section-title center">🎰 ¿No sabés qué sabor elegir?</h2>
+        <p class="section-subtitle">¡Girá la ruleta y dejá que el destino elija por vos!</p>
+        <div class="wheel-container">
+            <div class="wheel-wrapper">
+                <div class="wheel-pointer">▼</div>
+                <div class="wheel-canvas-wrap">
+                    <canvas id="wheelCanvas" width="700" height="700"></canvas>
+                </div>
+            </div>
+            <button class="wheel-spin-btn" id="spinBtn" onclick="spinWheel()">¡GIRAR!</button>
+        </div>
+        <div class="wheel-result hidden" id="wheelResult">
+            <div class="wheel-result__content">
+                <span class="wheel-result__emoji" id="resultEmoji">🍨</span>
+                <h3 id="resultText">¡Resultado!</h3>
+                <p id="resultSub">Tu sabor ideal</p>
+                <a href="productos.html" class="btn-go-order">Ir a pedir →</a>
+            </div>
+        </div>
+        <canvas id="confettiCanvas"></canvas>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p class="footer-title">Heladería Monroig</p>
+            <p class="footer-subtitle">Rafaela, Santa Fe · Los mejores helados artesanales</p>
+            <div class="admin-link"><a href="admin.html" class="admin-btn">· Administración ·</a></div>
+        </div>
+    </footer>
+
+    <script src="supabase-config.js"></script>
+    <script src="sabores.js"></script>
+</body>
+</html>
